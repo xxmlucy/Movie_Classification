@@ -14,7 +14,7 @@ A k-nearest-neighbors classifier that labels a movie as comedy or thriller from 
 
 ## Overview
 
-A from-scratch k-NN genre classifier, built as Project 3 for UC Berkeley's Data 8 (Foundations of Data Science), Fall 2021. The dataset holds 333 movie screenplays from the Cornell Movie-Dialogs Corpus, each described by the relative frequency of 5,000 stemmed words. The notebook explores the data, implements Euclidean distance and k-NN classification with no ML libraries, picks a small set of discriminating words as features, and measures accuracy on a held-out test set.
+A from-scratch k-NN genre classifier, built as Project 3 for UC Berkeley's Data 8 (Foundations of Data Science). The dataset holds 333 movie screenplays from the Cornell Movie-Dialogs Corpus, each described by the relative frequency of 5,000 stemmed words. The notebook explores the data, implements Euclidean distance and k-NN classification with no ML libraries, picks a small set of discriminating words as features, and measures accuracy on a held-out test set.
 
 ## Highlights
 
@@ -75,4 +75,4 @@ Python, Jupyter, `datascience`, NumPy, Matplotlib
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 8: Foundations of Data Science** (Fall 2021). The project skeleton, questions, dataset (derived from the [Cornell Movie-Dialogs Corpus](http://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html)), and autograder tests were provided by the course staff. I wrote the solution code, chose the features, and wrote the answers.
+Built for **UC Berkeley Data 8: Foundations of Data Science**. The project skeleton, questions, dataset (derived from the [Cornell Movie-Dialogs Corpus](http://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html)), and autograder tests were provided by the course staff. I wrote the solution code, chose the features, and wrote the answers.
